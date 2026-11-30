@@ -1,0 +1,36 @@
+
+#785. Is Graph Bipartite?
+
+from collections import deque
+class Solution:
+    def isBipartite(self, G: list[list[int]]) -> bool:
+        n = len(G)
+        x = [-1]*n
+
+        for i in range(n):
+
+            if x[i] == -1:
+                q=deque()
+                q.append(i)
+                x[i]=0
+                
+                while q:
+                    vertex =q.popleft()
+                    
+                    for adjvertex in G[vertex]:
+                        if x[adjvertex] == -1:
+                                x[adjvertex] = 1 - x[vertex]
+                                q.append(adjvertex)
+
+                        elif x[adjvertex] == x[vertex]:
+                            return False
+        
+        return True
+                    
+
+
+
+
+
+        
+        
