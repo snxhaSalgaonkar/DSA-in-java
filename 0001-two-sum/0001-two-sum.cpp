@@ -1,5 +1,3 @@
-
-
 class Solution {
 public:
     vector<int> twoSum(vector<int>& arr, int k) {
@@ -17,5 +15,3 @@ public:
         return {};  // Return an empty vector if no solution is found
     }
 };
-
-
