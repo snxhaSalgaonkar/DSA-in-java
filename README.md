@@ -17,5 +17,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1046-last-stone-weight](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1046-last-stone-weight) |
+## Hash Table
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
+## String
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
+## Greedy
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
+## Sorting
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
+## Counting
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 <!---LeetCode Topics End-->
