@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
@@ -18,12 +19,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1046-last-stone-weight](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
 ## Hash Table
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
 ## String
@@ -33,16 +36,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
 ## Sorting
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
 ## Counting
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
 <!---LeetCode Topics End-->
