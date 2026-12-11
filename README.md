@@ -54,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
