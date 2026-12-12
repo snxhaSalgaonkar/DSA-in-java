@@ -23,15 +23,19 @@ class Solution:
         
         near[l]=-1
         connected=[k,l]
-        for x in range(1,n):
-            if near[x]!=-1 and dist[x]>self.getDistance(points,x,l):
-                near[x]=l
-                dist[x]=self.getDistance(points,x,l)
-    
+        # for x in range(1,n):
+        #     if near[x]!=-1 and dist[x]>self.getDistance(points,x,l):
+        #         near[x]=l
+        #         dist[x]=self.getDistance(points,x,l)
+        j=l
         for i in range(1,n-1):
-            #getmin
+            #update near
+            for x in range(1,n):
+                if near[x]!=-1 and dist[x]>self.getDistance(points,x,j):
+                    near[x]=j
+                    dist[x]=self.getDistance(points,x,j)
+            #get next closest node
             min=inf
-            j=0
             for x in range(1,n):
                 if near[x]!=-1 and dist[x] <min :
                     min = dist[x]
@@ -39,12 +43,6 @@ class Solution:
             mincost+=min
             connected.append(j)
             near[j]=-1
-
-            #update near
-            for x in range(1,n):
-                if near[x]!=-1 and dist[x]>self.getDistance(points,x,j):
-                    near[x]=j
-                    dist[x]=self.getDistance(points,x,j)
 
         return mincost
 
