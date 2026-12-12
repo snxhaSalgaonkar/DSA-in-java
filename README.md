@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
+| [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -58,4 +59,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0175-combine-two-tables) |
+## Union-Find
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
+## Graph Theory
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
