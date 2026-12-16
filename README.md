@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0046-permutations) |
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1046-last-stone-weight) |
@@ -100,4 +101,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
