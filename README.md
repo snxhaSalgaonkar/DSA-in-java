@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 ## Counting
 |  |
 | ------- |
@@ -69,28 +70,34 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0684-redundant-connection](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0684-redundant-connection) |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
 |  |
 | ------- |
 | [0684-redundant-connection](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0684-redundant-connection) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Prim's Algorithm
 |  |
 | ------- |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Kruskal's Algorithm
 |  |
 | ------- |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Borůvka's Algorithm
 |  |
 | ------- |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Shortest Path
 |  |
@@ -112,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0684-redundant-connection](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0684-redundant-connection) |
+## Strongly Connected Component
+|  |
+| ------- |
+| [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 <!---LeetCode Topics End-->
