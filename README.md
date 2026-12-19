@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0684-redundant-connection](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0684-redundant-connection) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+| [1579-remove-max-number-of-edges-to-keep-graph-fully-traversable](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0684-redundant-connection) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+| [1579-remove-max-number-of-edges-to-keep-graph-fully-traversable](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Minimum Spanning Tree
 |  |
