@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0067-add-binary) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1405-longest-happy-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1405-longest-happy-string) |
 ## Greedy
@@ -125,4 +126,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+## Math
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0067-add-binary) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0067-add-binary) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
