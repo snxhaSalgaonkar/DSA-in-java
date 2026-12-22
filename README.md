@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0046-permutations) |
+| [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1046-last-stone-weight) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
 | [0684-redundant-connection](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0684-redundant-connection) |
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
@@ -138,4 +140,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0067-add-binary) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
