@@ -1,7 +1,6 @@
 class Solution:
     def coinChange(self, coins: list[int], amt: int) -> int:
         
-        coins.sort()
         s=set()
         q=deque()
         q.append([amt,0]) #amt,level
