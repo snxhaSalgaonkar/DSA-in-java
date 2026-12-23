@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0046-permutations) |
 | [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
+| [0435-non-overlapping-intervals](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1046-last-stone-weight) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
@@ -144,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
+| [0435-non-overlapping-intervals](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0435-non-overlapping-intervals) |
 ## Knapsack Problem
 |  |
 | ------- |
