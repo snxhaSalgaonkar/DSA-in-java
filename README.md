@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0067-add-binary) |
+| [0319-bulb-switcher](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0319-bulb-switcher) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -156,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
