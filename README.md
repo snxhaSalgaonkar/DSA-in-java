@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0046-permutations) |
+| [0054-spiral-matrix](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0054-spiral-matrix) |
 | [0322-coin-change](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0054-spiral-matrix) |
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 ## Heap (Priority Queue)
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0067-add-binary) |
 ## Dynamic Programming
 |  |
