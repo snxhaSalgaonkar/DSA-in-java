@@ -1,5 +1,6 @@
 #886. Possible Bipartition
 
+
 class Solution:
     def possibleBipartition(self, n: int, dislikes: list[list[int]]) -> bool:
         
