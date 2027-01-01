@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1046-last-stone-weight) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1584-min-cost-to-connect-all-points](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1584-min-cost-to-connect-all-points) |
 ## Breadth-First Search
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0054-spiral-matrix) |
 | [0994-rotting-oranges](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0994-rotting-oranges) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 ## Heap (Priority Queue)
 |  |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0767-reorganize-string) |
 | [1054-distant-barcodes](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1054-distant-barcodes) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 ## String
 |  |
 | ------- |
@@ -164,4 +167,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/0319-bulb-switcher) |
+## Prefix Sum
+|  |
+| ------- |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/snxhaSalgaonkar/DSA-in-java/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 <!---LeetCode Topics End-->
